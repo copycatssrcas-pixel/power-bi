@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice
+P001,Smartphone A,Electronics,220.0,300.0
+P002,Smartphone B,Electronics,300.0,380.0
+P003,Laptop X,Electronics,600.0,820.0
+P004,Laptop Y,Electronics,700.0,920.0
+P005,T-Shirt Basic,Apparel,5.0,10.0
+P006,Hoodie Pro,Apparel,15.0,30.0
+P007,Vacuum Clean,Home,80.0,120.0
+P008,Air Purifier,Home,120.0,180.0
+P009,Coffee Maker,Home,35.0,60.0
+P010,Desk Lamp,Home,10.0,20.0
